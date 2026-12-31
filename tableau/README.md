@@ -1,5 +1,15 @@
 # Tableau Dashboard
 
-This folder contains the Tableau dashboard resources and documentation for analysing retail sales trends, category profitability, return losses, vendor delivery delays and store stockout incidents.
+This folder contains the Tableau packaged workbook for the Retail Profit Leakage & Demand Optimization project.
 
-Published dashboard: [Add Tableau Public URL here]
+## Dashboard
+
+[**View the published Retail Profit Leakage Dashboard on Tableau Public**](https://public.tableau.com/app/profile/naga.sai.puneeth.siddam/viz/Retail_Profit_Leakage_Tableau/RetailProfitLeakageDashboard)
+
+## Visualisations
+
+- Monthly Sales Revenue Trend
+- Profit by Category
+- Return Loss by Reason
+- Vendor Delivery Delay
+- Stockout Incidents by Store
