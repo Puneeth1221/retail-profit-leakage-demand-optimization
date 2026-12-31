@@ -78,9 +78,11 @@ retail-profit-leakage-demand-optimization/
 
 ## Dashboards
 
-**Power BI:** Interactive dashboard covering sales, gross profit, net profit, return loss, stockout loss, vendor performance and promotion performance.
+### Power BI
+Interactive dashboard covering sales, gross profit, net profit, return loss, stockout loss, vendor performance and promotion performance.
 
-**Tableau:** Visual analysis of monthly sales trends, category profitability, return losses, vendor delivery delays and store stockout incidents.
+### Tableau
+[View Retail Profit Leakage Dashboard on Tableau Public](https://public.tableau.com/app/profile/naga.sai.puneeth.siddam/viz/Retail_Profit_Leakage_Tableau/RetailProfitLeakageDashboard)
 
 ## Key Findings
 
